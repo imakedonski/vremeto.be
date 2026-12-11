@@ -13,4 +13,9 @@ class Municipality extends Model
     ];
 
     public $timestamps = false;
+
+    public function region(): \Illuminate\Database\Eloquent\Relations\BelongsTo
+    {
+        return $this->belongsTo(Region::class);
+    }
 }
