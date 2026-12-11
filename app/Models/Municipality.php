@@ -6,5 +6,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class Municipality extends Model
 {
-    //
+    protected $fillable = [
+        'code',
+        'name',
+        'region_id',
+    ];
+
+    public $timestamps = false;
 }

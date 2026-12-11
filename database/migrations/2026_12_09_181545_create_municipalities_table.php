@@ -13,6 +13,7 @@ return new class extends Migration
     {
         Schema::create('municipalities', function (Blueprint $table) {
             $table->id();
+            $table->string('code', 10)->unique();
             $table->foreignId('region_id')->constrained()->cascadeOnDelete();
             $table->string('name');
 
