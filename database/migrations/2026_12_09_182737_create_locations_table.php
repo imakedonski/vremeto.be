@@ -16,6 +16,9 @@ return new class extends Migration
             $table->string('name');
             $table->string('slug')->unique();
             $table->foreignId('municipality_id')->constrained()->cascadeOnUpdate()->cascadeOnDelete();
+            $table->decimal('latitude', 10, 7)->nullable();
+            $table->decimal('longitude', 10, 7)->nullable();
+            $table->unsignedSmallInteger('altitude')->nullable();
             $table->boolean('enabled')->default(true);
             $table->timestamps();
         });
