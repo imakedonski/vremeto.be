@@ -36,7 +36,7 @@ class LocationController extends Controller
      */
     public function show(Location $location)
     {
-        //
+        dd($location);
     }
 
     /**
