@@ -54,6 +54,7 @@ class ImportLocations extends Command
                     [
                         'name' => $location['name'],
                         'municipality_id' => $municipality->id,
+                        'ekatte_id' => $location['ekatte'],
                         'slug' => $slug,
                         'altitude' => $location['altitude'],
                     ],
